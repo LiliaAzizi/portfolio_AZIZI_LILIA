@@ -1,0 +1,13 @@
+.container{ /* si c'est une classe on cible avec un point mais si c'est un id on cible avec un #*/
+	margin-top: 30px;
+}
+.card-img-top{
+	width: auto;
+	height: auto;
+}
+
+#btn-retour {
+  margin: auto auto;
+  background-color: light-grey;
+}
+
